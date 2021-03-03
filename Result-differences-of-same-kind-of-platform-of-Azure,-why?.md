@@ -31,4 +31,6 @@ And the evaluation result of the experiment:
 
 
 
+My findings, in that case, there are differences between RMSE and R2(Coefficient of determination) which are the most important metric for regression analysis. Although it was mentioned that both of them are not the same still I haven't found any documentation about the same algorithm using different methodology under the hood. That is why I have raised this question. 
+ 
 
