@@ -9,7 +9,25 @@ we have used **Boosted decision trees** with the following parameters:
 ## Azure ML Studio(Classic)
 
 Microsoft has released the drag and drop machine learning builder in 2015. Since then many organizations used it to do machine learning modeling building and use the model as web services. I have used it myself in different organizations professionally. We have created a model with the experiment  as follows:
+
 ![Azure ML Studio Classic experiment]( http://cruzetechs.eu/wp-content/uploads/2021/03/AzureML_studio_Classic.png)
+
+
+### And it gives us the following results: 
+
+![Evaluation results of the ML Studio Classic](http://cruzetechs.eu/wp-content/uploads/2021/03/AzureML_studio_Classic_evaluation_results.png)
+
+
+## Azure ML Studio (Designer)
+
+According to Microsoft "Azure Machine Learning is a separate and modernized service that delivers a complete data science platform". which can be accessed using Azure portal and it very nice, flexible, modern, scalable, modular pipelines to automate workflow and also capable of doing AutoML.
+Here is the designer pipeline for our model development:
+
+![Azure ML Studio designer experiment](http://cruzetechs.eu/wp-content/uploads/2021/03/AzureML_studio.png)
+
+And the evaluation result of the experiment: 
+
+![Evaluation result of the Designer Studui](http://cruzetechs.eu/wp-content/uploads/2021/03/AzureML_studio_evaluation_results.png)
 
 
 
